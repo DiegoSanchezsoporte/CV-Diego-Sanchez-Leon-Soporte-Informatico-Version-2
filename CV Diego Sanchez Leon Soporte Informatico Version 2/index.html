@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Sánchez León — Soporte Informático (N1/N2) | Analista Programador</title>
+    
+    <!-- SEO & OpenGraph -->
+    <meta name="description" content="CV de Diego Sánchez León - Especialista en Soporte Informático (N1/N2) y Analista Programador. Resolución de incidentes, redes y automatización TI.">
+    <meta property="og:title" content="Diego Sánchez León — Soporte Informático N1/N2">
+    <meta property="og:description" content="Especialista en Soporte TI, continuidad operativa e infraestructura.">
+    <meta property="og:type" content="website">
+    <meta name="author" content="Diego Sánchez León">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide-like using svgs) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-wrapper">
+            <nav>
+                <a href="#" class="logo">DSL.Tech</a>
+                
+                <ul class="nav-links">
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#logros">Logros</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#experiencia">Experiencia</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+
+                <div class="nav-controls">
+                    <button class="theme-toggle" id="theme-toggle" title="Cambiar tema">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#inicio" onclick="toggleMenu()">Inicio</a>
+        <a href="#sobre-mi" onclick="toggleMenu()">Sobre mí</a>
+        <a href="#logros" onclick="toggleMenu()">Logros</a>
+        <a href="#habilidades" onclick="toggleMenu()">Habilidades</a>
+        <a href="#experiencia" onclick="toggleMenu()">Experiencia</a>
+        <a href="#proyectos" onclick="toggleMenu()">Proyectos</a>
+        <a href="#contacto" onclick="toggleMenu()">Contacto</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <span class="subtitle" id="hero-title"></span>
+                    <h1 id="hero-name"></h1>
+                    <p id="hero-summary"></p>
+                    <div class="hero-btns">
+                        <button class="btn btn-primary" onclick="window.print()">
+                            <i class="fas fa-file-pdf"></i> Descargar CV (PDF)
+                        </button>
+                        <a href="#contacto" class="btn btn-outline">
+                            <i class="fas fa-envelope"></i> Contacto
+                        </a>
+                        <a id="hero-github" href="#" target="_blank" class="btn btn-outline">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-img reveal">
+                    <img src="assets/img/avatar.svg" alt="Diego Sánchez León Avatar">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me -->
+        <section class="section-padding" id="sobre-mi">
+            <div class="container reveal">
+                <h2 class="section-title">Sobre mí</h2>
+                <div class="about-content">
+                    <p id="about-text" class="large-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="section-padding" id="logros">
+            <div class="container">
+                <h2 class="section-title reveal">Hitos y Logros</h2>
+                <div class="achievements-grid" id="achievements-container">
+                    <!-- Dynamic Loading -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section-padding" id="habilidades">
+            <div class="container">
+                <h2 class="section-title reveal">Habilidades Técnicas</h2>
+                <div class="skills-grid" id="skills-container">
+                    <!-- Dynamic Loading -->
+                </div>
+                
+                <h3 class="reveal" style="margin-top: 3rem; margin-bottom: 1.5rem;">Herramientas de Soporte TI</h3>
+                <div class="tools-showcase reveal" id="tools-container">
+                    <!-- Dynamic Loading -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section-padding" id="experiencia">
+            <div class="container">
+                <h2 class="section-title reveal">Experiencia Laboral</h2>
+                <div class="timeline" id="experience-container">
+                    <!-- Dynamic Loading -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section-padding" id="proyectos">
+            <div class="container">
+                <h2 class="section-title reveal">Proyectos Orientados a Soporte</h2>
+                <div class="projects-grid" id="projects-container">
+                    <!-- Dynamic Loading -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section-padding" id="contacto">
+            <div class="container reveal">
+                <h2 class="section-title">Contacto</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <p>¿Tienes algún requerimiento técnico o buscas fortalecer tu equipo de soporte? Hablemos.</p>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p id="contact-email"></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <p id="contact-phone"></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <p><a id="contact-linkedin" href="#" target="_blank">Diego Sánchez León</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="form-name" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="form-email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="form-message" rows="5" required placeholder="¿En qué puedo ayudarte?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Diego Sánchez León. Todos los derechos reservados.</p>
+            <p style="font-size: 0.8rem; color: var(--secondary); margin-top: 1rem;">Construido con Vanilla JS + Pasión por el Soporte TI</p>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
